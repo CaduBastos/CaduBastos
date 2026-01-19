@@ -1,14 +1,7 @@
 ## Hi, I'm Carlos 👋
 
-I'm an **Electrical Engineering student** with a strong focus on **Embedded Systems,
-Firmware Development, and Electronics**.
-
-My background combines **low-level software development**, **microcontroller-based
-systems**, and **electronic hardware design**, developed through academic projects
-and professional experience in technical support and engineering-oriented workflows.
-
-I enjoy working close to the hardware, understanding systems end-to-end — from
-schematics and PCB layout to firmware and system-level software.
+I'm an Electrical Engineering student focused on Embedded Systems, Firmware Development,
+and Electronics, with hands-on experience in both software and hardware design.
 
 ---
 

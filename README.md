@@ -43,3 +43,6 @@ ESP-IDF • Embedded Linux toolchains
 - Embedded and real-time systems  
 - Firmware optimization and debugging  
 - Electronics applied to real-world products  
+
+📄 Online CV: https://cadubastos.github.io/cv  
+🔗 LinkedIn: https://www.linkedin.com/in/cadubastos/
